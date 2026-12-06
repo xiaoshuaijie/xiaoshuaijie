@@ -80,21 +80,9 @@
 ## GitHub 概览
 
 <p align="center">
-  <a href="https://github.com/xiaoshuaijie?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=github_dark&amp;bg_color=0E1E23&amp;border_color=27464D&amp;title_color=70DFBA&amp;icon_color=70DFBA&amp;ring_color=70DFBA&amp;text_color=C9DDD9&amp;border_radius=12">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;icon_color=087C62&amp;ring_color=087C62&amp;text_color=264B45&amp;border_radius=12">
-      <img alt="jie's GitHub 公开活动统计" src="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;icon_color=087C62&amp;ring_color=087C62&amp;text_color=264B45&amp;border_radius=12" height="170">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/xiaoshuaijie?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=github_dark&amp;bg_color=0E1E23&amp;border_color=27464D&amp;title_color=70DFBA&amp;text_color=C9DDD9&amp;border_radius=12">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;text_color=264B45&amp;border_radius=12">
-      <img alt="jie's 常用编程语言统计" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;text_color=264B45&amp;border_radius=12" height="170">
-    </picture>
-  </a>
+  <a href="https://github.com/xiaoshuaijie?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=github_dark&amp;bg_color=0E1E23&amp;border_color=27464D&amp;title_color=70DFBA&amp;icon_color=70DFBA&amp;ring_color=70DFBA&amp;text_color=C9DDD9&amp;border_radius=12"><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;icon_color=087C62&amp;ring_color=087C62&amp;text_color=264B45&amp;border_radius=12"><img alt="jie's GitHub 公开活动统计" src="https://github-stats-extended.vercel.app/api?username=xiaoshuaijie&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;icon_color=087C62&amp;ring_color=087C62&amp;text_color=264B45&amp;border_radius=12" height="182"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/xiaoshuaijie?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=github_dark&amp;bg_color=0E1E23&amp;border_color=27464D&amp;title_color=70DFBA&amp;text_color=C9DDD9&amp;border_radius=12"><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;text_color=264B45&amp;border_radius=12"><img alt="jie's 常用编程语言统计" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xiaoshuaijie&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;theme=light_github&amp;bg_color=F2F7F5&amp;border_color=BDD3CB&amp;title_color=087C62&amp;text_color=264B45&amp;border_radius=12" height="182"></picture></a>
 </p>
 
 ---
